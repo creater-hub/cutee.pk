@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💕</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background-color: #ffd6e7;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .message-box {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: #fff0f6;
+        padding: 30px;
+        border-radius: 25px;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+        max-width: 80%;
+    }
+
+    h1 {
+        color: #ff4da6;
+        font-size: 2.2rem;
+    }
+
+    p {
+        font-size: 1.4rem;
+        color: #cc0066;
+    }
+
+    /* floating cute stickers */
+    .sticker {
+        position: absolute;
+        width: 70px;
+        animation: float 5s infinite ease-in-out;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-25px); }
+        100% { transform: translateY(0); }
+    }
+
+</style>
+</head>
+<body>
+
+<div class="message-box">
+    <h1>💖 A Message For You 💖</h1>
+    <p id="msg">i just wanted to say… YOU SLAYED THIS EID 💅✨</p>
+	<p id="msg">stay soft, stay pretty, stay YOU 💖</p>
+
+</div>
+
+<!-- girly aesthetic stickers -->
+<img src="cute.png" class="sticker" style="top:5%; left:5%;">
+<img src="slay.png" class="sticker" style="top:80%; left:8%;">
+<img src="lily.png" class="sticker" style="top:15%; right:5%;">
+<img src="a.png" class="sticker" style="top:75%; right:10%;">
+<img src="pookie.png" class="sticker" style="top:40%; left:2%;">
+
+
+</body>
+</html>
